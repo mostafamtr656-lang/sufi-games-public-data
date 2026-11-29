@@ -1,7 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T23:39:07Z",
+  "updatedAt": "2026-11-29T17:48:03Z",
   "games": [
+    {
+      "id": "99ec0a76-9ce5-4f5f-a7b3-a4ec93edb9f8",
+      "title": "Dreamworks shrek sepor silm",
+      "titleAr": "Dreamworks shrek sepor silm",
+      "slug": "dreamworks-shrek-sepor-silm",
+      "platform": "ps2",
+      "platformLabel": "PS2",
+      "genre": "القتال | أكشن",
+      "region": "USA",
+      "fileSize": "1.5GB",
+      "cusa": "SLUS21197",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 0,
+      "coverImage": "/media/game/99ec0a76-9ce5-4f5f-a7b3-a4ec93edb9f8/cover?v=2026-11-29T15%3A47%3A00.839Z"
+    },
+    {
+      "id": "e289c509-3535-4896-9181-d9f0ba82d578",
+      "title": "Rocket League",
+      "titleAr": "Rocket League",
+      "slug": "rocket-league",
+      "platform": "ps4",
+      "platformLabel": "PS4",
+      "genre": "رياضة | كرة قدم | سباقات | متعدد لاعبين",
+      "region": "USA",
+      "fileSize": "32GB",
+      "cusa": "CUSA01163",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 0,
+      "coverImage": "/media/game/e289c509-3535-4896-9181-d9f0ba82d578/cover?v=2026-11-29T14%3A12%3A37.858Z"
+    },
     {
       "id": "2ecd678f-8063-4704-9208-2f84a93f7776",
       "title": "Call of Duty Vanguard",
@@ -31,7 +63,7 @@
       "cusa": "CUSA13467",
       "score": "",
       "ratingCount": 0,
-      "favoriteCount": 0,
+      "favoriteCount": 1,
       "coverImage": "/media/game/688bbea3-e589-490c-bdd1-205245e87e17/cover?v=2026-11-26T11%3A52%3A04.411Z"
     },
     {
@@ -47,7 +79,7 @@
       "cusa": "CUSA012346",
       "score": "",
       "ratingCount": 0,
-      "favoriteCount": 0,
+      "favoriteCount": 1,
       "coverImage": "/media/game/49cde487-16da-4159-9b0a-0684912e5b7c/cover?v=2026-11-26T11%3A52%3A27.755Z"
     },
     {
@@ -109,8 +141,8 @@
       "region": "",
       "fileSize": "150GB",
       "cusa": "CUSA15010",
-      "score": "",
-      "ratingCount": 0,
+      "score": "5.0",
+      "ratingCount": 1,
       "favoriteCount": 1,
       "coverImage": "/media/game/a320ab4c-8a7f-4077-8e3c-fd85db5c2c87/cover?v=2026-11-18T09%3A21%3A49.328Z"
     },
@@ -1709,8 +1741,8 @@
       "region": "EUR | USA",
       "fileSize": "102GB",
       "cusa": "CUSA00411|CUSA00419",
-      "score": "4.8",
-      "ratingCount": 3,
+      "score": "4.9",
+      "ratingCount": 4,
       "favoriteCount": 14,
       "coverImage": "/media/game/23d20cb2-e19d-4e9b-997d-d77af2c4ac5d/cover?v=2026-09-18T23%3A42%3A52.643Z"
     },
