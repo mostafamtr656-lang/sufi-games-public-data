@@ -1,7 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T17:16:33Z",
+  "updatedAt": "2026-12-04T20:47:41Z",
   "games": [
+    {
+      "id": "39914fed-35ce-4d2f-9c30-7be749d5650c",
+      "title": "Call of Duty: WWll",
+      "titleAr": "Call of Duty: WWll",
+      "slug": "call-of-duty-wwll",
+      "platform": "arabic",
+      "platformLabel": "ARABIC",
+      "genre": "أكشن | القتال | إطلاق نار",
+      "region": "EUR",
+      "fileSize": "65GB",
+      "cusa": "CUSA08631",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 0,
+      "coverImage": "/media/game/39914fed-35ce-4d2f-9c30-7be749d5650c/cover?v=2026-12-04T18%3A24%3A36.279Z"
+    },
     {
       "id": "e5b8786a-4fb3-41df-90e8-c2006ce80216",
       "title": "Prison Break: The Conspiracy",
@@ -1839,7 +1855,7 @@
       "cusa": "CUSA00411|CUSA00419",
       "score": "4.9",
       "ratingCount": 4,
-      "favoriteCount": 14,
+      "favoriteCount": 15,
       "coverImage": "/media/game/23d20cb2-e19d-4e9b-997d-d77af2c4ac5d/cover?v=2026-09-18T23%3A42%3A52.643Z"
     },
     {
