@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T20:28:25Z",
+  "updatedAt": "2026-12-07T13:18:37Z",
   "games": [
     {
       "id": "39914fed-35ce-4d2f-9c30-7be749d5650c",
@@ -79,7 +79,7 @@
       "cusa": "CUSA12345",
       "score": "5.0",
       "ratingCount": 2,
-      "favoriteCount": 3,
+      "favoriteCount": 4,
       "coverImage": "/media/game/fcddc4b3-4c30-4e77-b6a5-016c269b3346/cover?v=2026-12-01T18%3A56%3A56.982Z"
     },
     {
@@ -1759,7 +1759,7 @@
       "cusa": "",
       "score": "",
       "ratingCount": 0,
-      "favoriteCount": 4,
+      "favoriteCount": 5,
       "coverImage": "/media/game/2ccc2e0d-4518-4c40-b0fd-9d42274e968d/cover?v=2026-09-18T16%3A30%3A56.814Z"
     },
     {
