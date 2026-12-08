@@ -1,7 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T13:18:37Z",
+  "updatedAt": "2026-12-08T18:19:27Z",
   "games": [
+    {
+      "id": "c21644b2-47e8-4599-b419-f75935c5d097",
+      "title": "Mortal Kombat 9",
+      "titleAr": "Mortal Kombat 9",
+      "slug": "mortal-kombat-9",
+      "platform": "ps4",
+      "platformLabel": "PS4",
+      "genre": "القتال | أكشن",
+      "region": "USA",
+      "fileSize": "9GB",
+      "cusa": "CUSA15379",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 0,
+      "coverImage": "/media/game/c21644b2-47e8-4599-b419-f75935c5d097/cover?v=2026-12-08T15%3A21%3A13.267Z"
+    },
     {
       "id": "39914fed-35ce-4d2f-9c30-7be749d5650c",
       "title": "Call of Duty: WWll",
