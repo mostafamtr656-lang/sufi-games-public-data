@@ -1,7 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T18:19:27Z",
+  "updatedAt": "2026-12-10T09:32:32Z",
   "games": [
+    {
+      "id": "62451b40-db11-4b9f-a194-f9be97bff167",
+      "title": "Battlefield 1",
+      "titleAr": "Battlefield 1",
+      "slug": "battlefield-1",
+      "platform": "arabic",
+      "platformLabel": "ARABIC",
+      "genre": "أكشن | إطلاق نار | متعدد لاعبين",
+      "region": "EUR",
+      "fileSize": "68GB",
+      "cusa": "CUSA02387",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 0,
+      "coverImage": "/media/game/62451b40-db11-4b9f-a194-f9be97bff167/cover?v=2026-12-09T21%3A48%3A37.825Z"
+    },
     {
       "id": "c21644b2-47e8-4599-b419-f75935c5d097",
       "title": "Mortal Kombat 9",
@@ -528,7 +544,7 @@
       "score": "",
       "ratingCount": 0,
       "favoriteCount": 3,
-      "coverImage": "/media/game/b22f6c60-1fa6-4ccf-b583-2f1fc1667aa4/cover?v=2026-10-16T11%3A04%3A52.581Z"
+      "coverImage": "/media/game/b22f6c60-1fa6-4ccf-b583-2f1fc1667aa4/cover?v=2026-12-09T21%3A53%3A28.994Z"
     },
     {
       "id": "331d4308-0807-427a-b967-d11b48e5e794",
@@ -1889,6 +1905,54 @@
       "ratingCount": 1,
       "favoriteCount": 1,
       "coverImage": "/media/game/7e911789-6a58-49f5-a0d4-7f34676e0e58/cover?v=2026-09-14T14%3A44%3A24.850Z"
+    },
+    {
+      "id": "2171bc2c-03ca-4d8e-93ea-1d4602ccf5e1",
+      "title": "Bendy Lone Wolf PS4",
+      "titleAr": "Bendy Lone Wolf PS4",
+      "slug": "bendy-lone-wolf-ps4",
+      "platform": "ps4",
+      "platformLabel": "PS4",
+      "genre": "رعب | مغامرات | البقاء | ألغاز",
+      "region": "",
+      "fileSize": "2gb",
+      "cusa": "",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 0,
+      "coverImage": "/media/game/2171bc2c-03ca-4d8e-93ea-1d4602ccf5e1/cover?v=2026-12-10T08%3A58%3A48.899Z"
+    },
+    {
+      "id": "43f18a98-268c-48ea-b791-58e435953e35",
+      "title": "CRASH TEAM RACING NITRO-FUELED",
+      "titleAr": "CRASH TEAM RACING NITRO-FUELED",
+      "slug": "crash-team-racing-nitro-fueled",
+      "platform": "ps4",
+      "platformLabel": "PS4",
+      "genre": "سباقات | متعدد لاعبين",
+      "region": "USA",
+      "fileSize": "13gb",
+      "cusa": "",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 0,
+      "coverImage": "/media/game/43f18a98-268c-48ea-b791-58e435953e35/cover?v=2026-12-09T21%3A50%3A13.139Z"
+    },
+    {
+      "id": "c3f3596a-4a08-4547-a609-5896dade6740",
+      "title": "Skate",
+      "titleAr": "Skate",
+      "slug": "skate",
+      "platform": "ps4",
+      "platformLabel": "PS4",
+      "genre": "رياضة",
+      "region": "USA",
+      "fileSize": "16GB",
+      "cusa": "",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 0,
+      "coverImage": "/media/game/c3f3596a-4a08-4547-a609-5896dade6740/cover?v=2026-12-09T21%3A22%3A24.039Z"
     }
   ],
   "saveData": [],
