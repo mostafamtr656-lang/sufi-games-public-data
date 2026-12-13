@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T14:45:25Z",
+  "updatedAt": "2026-12-13T05:56:48Z",
   "games": [
     {
       "id": "9f084712-677c-4383-a96b-619984acb7a0",
@@ -384,7 +384,7 @@
       "score": "",
       "ratingCount": 0,
       "favoriteCount": 0,
-      "coverImage": "/media/game/85d538d0-1647-40e2-a793-88792ab76f1c/cover?v=2026-12-10T19%3A54%3A06.546Z"
+      "coverImage": "/media/game/85d538d0-1647-40e2-a793-88792ab76f1c/cover?v=2026-12-12T21%3A42%3A56.107Z"
     },
     {
       "id": "5d58fbab-0ded-43c7-87cd-9e44e76fcece",
@@ -2337,6 +2337,22 @@
       "ratingCount": 1,
       "favoriteCount": 1,
       "coverImage": "/media/game/7e911789-6a58-49f5-a0d4-7f34676e0e58/cover?v=2026-09-14T14%3A44%3A24.850Z"
+    },
+    {
+      "id": "055eb6c1-68a5-4a40-8dff-6680ba3903af",
+      "title": "Dragon ball raglng blrst 2",
+      "titleAr": "Dragon ball raglng blrst 2",
+      "slug": "dragon-ball-raglng-blrst-2",
+      "platform": "ps4",
+      "platformLabel": "PS4",
+      "genre": "أكشن | القتال",
+      "region": "JPN",
+      "fileSize": "5.8GB",
+      "cusa": "CUSA90158",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 0,
+      "coverImage": "/media/game/055eb6c1-68a5-4a40-8dff-6680ba3903af/cover?v=2026-12-12T17%3A21%3A45.623Z"
     },
     {
       "id": "7dba4c8f-1438-4332-a6d3-00efc1a2b088",
