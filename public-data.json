@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T11:59:21Z",
+  "updatedAt": "2026-12-16T05:55:30Z",
   "games": [
     {
       "id": "3ad8ce40-e8bd-4ab0-bc82-1f0355026322",
@@ -16,7 +16,7 @@
       "score": "",
       "ratingCount": 0,
       "favoriteCount": 0,
-      "coverImage": "/media/game/3ad8ce40-e8bd-4ab0-bc82-1f0355026322/cover?v=2026-12-15T08%3A19%3A13.544Z"
+      "coverImage": "/media/game/3ad8ce40-e8bd-4ab0-bc82-1f0355026322/cover?v=2026-12-15T13%3A27%3A24.388Z"
     },
     {
       "id": "c8cbe68f-9e25-44f7-bd4c-3fd37bd74c02",
@@ -1923,22 +1923,6 @@
       "coverImage": "/media/game/7ebee95f-4833-4639-b675-4be3831be098/cover?v=2026-09-29T01%3A41%3A37.372Z"
     },
     {
-      "id": "e1fd7a0e-eab7-44b2-a88a-ad58f771ba24",
-      "title": "Ghost of Tsushima",
-      "titleAr": "Ghost of Tsushima",
-      "slug": "ghost-of-tsushima-directors-cut",
-      "platform": "arabic",
-      "platformLabel": "ARABIC",
-      "genre": "اكشن | مغامرات | عالم مفتوح",
-      "region": "EUR",
-      "fileSize": "49GB",
-      "cusa": "CUSA13323",
-      "score": "",
-      "ratingCount": 0,
-      "favoriteCount": 3,
-      "coverImage": "/media/game/e1fd7a0e-eab7-44b2-a88a-ad58f771ba24/cover?v=2026-09-25T10%3A46%3A35.047Z"
-    },
-    {
       "id": "fee26f2d-fb28-4700-8803-6127258da1eb",
       "title": "Detroit: Become Human",
       "titleAr": "Detroit: Become Human",
@@ -2593,6 +2577,70 @@
       "ratingCount": 1,
       "favoriteCount": 1,
       "coverImage": "/media/game/7e911789-6a58-49f5-a0d4-7f34676e0e58/cover?v=2026-09-14T14%3A44%3A24.850Z"
+    },
+    {
+      "id": "1a90d3c4-2ba8-433f-97f3-a6bf6bb091a2",
+      "title": "Persona 3 fes",
+      "titleAr": "Persona 3 fes",
+      "slug": "persona-3-fes",
+      "platform": "ps2",
+      "platformLabel": "PS2",
+      "genre": "RPG | مغامرات",
+      "region": "USA",
+      "fileSize": "3GB",
+      "cusa": "SLUS21621",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 0,
+      "coverImage": "/media/game/1a90d3c4-2ba8-433f-97f3-a6bf6bb091a2/cover?v=2026-12-15T22%3A14%3A02.042Z"
+    },
+    {
+      "id": "559207dd-d3b7-432c-880a-85cb2fa4fa90",
+      "title": "Hogwarts legacy",
+      "titleAr": "Hogwarts legacy",
+      "slug": "hogwarts-legacy",
+      "platform": "ps4",
+      "platformLabel": "PS4",
+      "genre": "RPG | عالم مفتوح | مغامرات",
+      "region": "USA",
+      "fileSize": "65 GB",
+      "cusa": "CUSA12824",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 0,
+      "coverImage": "/media/game/559207dd-d3b7-432c-880a-85cb2fa4fa90/cover?v=2026-12-15T22%3A08%3A09.643Z"
+    },
+    {
+      "id": "81f0aa62-7e1e-483b-b279-b9fcd140fe4e",
+      "title": "Ghost Recon Wildlands Ultimate Edition",
+      "titleAr": "Ghost Recon Wildlands Ultimate Edition",
+      "slug": "ghost-recon-wildlands-ultimate-edition",
+      "platform": "ps4",
+      "platformLabel": "PS4",
+      "genre": "أكشن | إطلاق نار | عالم مفتوح | متعدد لاعبين",
+      "region": "USA",
+      "fileSize": "63 - 64 GB",
+      "cusa": "CUSA02902",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 0,
+      "coverImage": "/media/game/81f0aa62-7e1e-483b-b279-b9fcd140fe4e/cover?v=2026-12-15T21%3A29%3A44.549Z"
+    },
+    {
+      "id": "62fda8f4-69d2-4284-890b-bb702c227ffb",
+      "title": "Gang beasts",
+      "titleAr": "Gang beasts",
+      "slug": "gang-beasts",
+      "platform": "ps4",
+      "platformLabel": "PS4",
+      "genre": "أكشن | خفيف | متعدد لاعبين",
+      "region": "EUR",
+      "fileSize": "2.08 GB",
+      "cusa": "CUSA04865",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 0,
+      "coverImage": "/media/game/62fda8f4-69d2-4284-890b-bb702c227ffb/cover?v=2026-12-15T16%3A57%3A23.040Z"
     },
     {
       "id": "347dabad-b22c-43ab-9d24-4af54e9fa3de",
