@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T05:55:30Z",
+  "updatedAt": "2026-12-16T17:11:29Z",
   "games": [
     {
       "id": "3ad8ce40-e8bd-4ab0-bc82-1f0355026322",
@@ -2577,6 +2577,22 @@
       "ratingCount": 1,
       "favoriteCount": 1,
       "coverImage": "/media/game/7e911789-6a58-49f5-a0d4-7f34676e0e58/cover?v=2026-09-14T14%3A44%3A24.850Z"
+    },
+    {
+      "id": "d05cbaf7-f36c-4c03-90e2-b638c8305b0d",
+      "title": "Assassins Creed 1",
+      "titleAr": "Assassins Creed 1",
+      "slug": "assassins-creed-1",
+      "platform": "ps4",
+      "platformLabel": "PS4",
+      "genre": "أكشن | مغامرات | عالم مفتوح",
+      "region": "-",
+      "fileSize": "4.2 GB",
+      "cusa": "-",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 0,
+      "coverImage": "/media/game/d05cbaf7-f36c-4c03-90e2-b638c8305b0d/cover?v=2026-12-16T15%3A25%3A48.671Z"
     },
     {
       "id": "1a90d3c4-2ba8-433f-97f3-a6bf6bb091a2",
