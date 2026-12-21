@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T21:34:16Z",
+  "updatedAt": "2026-12-21T15:12:26Z",
   "games": [
     {
       "id": "61e17cac-b9c9-4c08-848a-fe915d68cee7",
@@ -2687,7 +2687,7 @@
       "cusa": "CUSA76190",
       "score": "5.0",
       "ratingCount": 1,
-      "favoriteCount": 0,
+      "favoriteCount": 1,
       "coverImage": "/media/game/d8fab43e-799a-45f3-92f2-a74b35d8a326/cover?v=2026-12-18T12%3A54%3A48.718Z"
     },
     {
