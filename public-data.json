@@ -1,7 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T23:02:50Z",
+  "updatedAt": "2026-12-23T13:44:29Z",
   "games": [
+    {
+      "id": "d397ad53-e05f-49c2-b31f-f95816474804",
+      "title": "Super Bunny Man",
+      "titleAr": "Super Bunny Man",
+      "slug": "super-bunny-man",
+      "platform": "ps4",
+      "platformLabel": "PS4",
+      "genre": "منصات | خفيف | مغامرات",
+      "region": "USA",
+      "fileSize": "1.50GB",
+      "cusa": "CUSA49604",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 1,
+      "coverImage": "/media/game/d397ad53-e05f-49c2-b31f-f95816474804/cover?v=2026-12-23T06%3A36%3A18.078Z"
+    },
     {
       "id": "61e17cac-b9c9-4c08-848a-fe915d68cee7",
       "title": "Phantom Blade Zero",
