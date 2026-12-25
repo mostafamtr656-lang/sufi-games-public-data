@@ -1,7 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T01:18:11Z",
+  "updatedAt": "2026-12-25T18:42:14Z",
   "games": [
+    {
+      "id": "54f547cc-1c6e-42c0-85f1-1bbac945bbe8",
+      "title": "RACE DRIVER GRID",
+      "titleAr": "RACE DRIVER GRID",
+      "slug": "race-driver-grid",
+      "platform": "ps4",
+      "platformLabel": "PS4",
+      "genre": "سباقات | محاكاة",
+      "region": "USA",
+      "fileSize": "8.1GB",
+      "cusa": "CUSA32146",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 0,
+      "coverImage": "/media/game/54f547cc-1c6e-42c0-85f1-1bbac945bbe8/cover?v=2026-12-25T11%3A20%3A55.841Z"
+    },
+    {
+      "id": "4298b8fe-dfaf-45aa-9ba0-aebc743ea7a6",
+      "title": "Final Fantasy Resonance",
+      "titleAr": "Final Fantasy Resonance",
+      "slug": "final-fantasy-resonance",
+      "platform": "ps4",
+      "platformLabel": "PS4",
+      "genre": "أكشن | مغامرات",
+      "region": "USA",
+      "fileSize": "9.1GB",
+      "cusa": "CUSA567821",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 0,
+      "coverImage": "/media/game/4298b8fe-dfaf-45aa-9ba0-aebc743ea7a6/cover?v=2026-12-25T11%3A10%3A30.166Z"
+    },
     {
       "id": "d397ad53-e05f-49c2-b31f-f95816474804",
       "title": "Super Bunny Man",
@@ -2287,7 +2319,7 @@
       "cusa": "",
       "score": "",
       "ratingCount": 0,
-      "favoriteCount": 3,
+      "favoriteCount": 4,
       "coverImage": "/media/game/cd4a732f-5469-4bfc-8890-f2e1eb63cbd8/cover?v=2026-09-16T15%3A50%3A16.518Z"
     },
     {
