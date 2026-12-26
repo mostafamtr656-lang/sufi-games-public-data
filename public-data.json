@@ -1,7 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T01:09:13Z",
+  "updatedAt": "2026-12-26T17:39:31Z",
   "games": [
+    {
+      "id": "79d69f6e-ec51-4e54-b077-c2e26a95a737",
+      "title": "GTA vice city",
+      "titleAr": "GTA vice city",
+      "slug": "gta-vice-city",
+      "platform": "ps4",
+      "platformLabel": "PS4",
+      "genre": "أكشن | عالم مفتوح | مغامرات",
+      "region": "USA",
+      "fileSize": "9.1GB",
+      "cusa": "CUSA23134",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 0,
+      "coverImage": "/media/game/79d69f6e-ec51-4e54-b077-c2e26a95a737/cover?v=2026-12-26T11%3A36%3A05.844Z"
+    },
+    {
+      "id": "7a2b817c-e959-4711-aea9-eeb63fb47572",
+      "title": "GTA IV",
+      "titleAr": "GTA IV",
+      "slug": "gta-iv",
+      "platform": "ps4",
+      "platformLabel": "PS4",
+      "genre": "إطلاق نار | عالم مفتوح | أكشن",
+      "region": "USA",
+      "fileSize": "23.4GB",
+      "cusa": "CUSA32134",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 0,
+      "coverImage": "/media/game/7a2b817c-e959-4711-aea9-eeb63fb47572/cover?v=2026-12-26T11%3A33%3A52.650Z"
+    },
     {
       "id": "83b6b7fe-73ba-4bf7-b372-f657091dacab",
       "title": "The Last of Us Part II Remaster",
