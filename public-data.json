@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T11:24:50Z",
+  "updatedAt": "2026-12-28T22:24:43Z",
   "games": [
     {
       "id": "87090cb5-a31e-4425-8054-ee8b50a8f002",
@@ -14,9 +14,9 @@
       "fileSize": "1GB",
       "cusa": "CUSA12345",
       "score": "5.0",
-      "ratingCount": 2,
+      "ratingCount": 3,
       "favoriteCount": 5,
-      "coverImage": "/media/game/87090cb5-a31e-4425-8054-ee8b50a8f002/cover?v=2026-12-27T15%3A26%3A25.487Z"
+      "coverImage": "/media/game/87090cb5-a31e-4425-8054-ee8b50a8f002/cover?v=2026-12-28T14%3A45%3A15.143Z"
     },
     {
       "id": "79d69f6e-ec51-4e54-b077-c2e26a95a737",
@@ -2206,7 +2206,7 @@
       "fileSize": "39GB",
       "cusa": "CUSA09417",
       "score": "5.0",
-      "ratingCount": 1,
+      "ratingCount": 2,
       "favoriteCount": 2,
       "coverImage": "/media/game/fee26f2d-fb28-4700-8803-6127258da1eb/cover?v=2026-09-29T01%3A25%3A44.375Z"
     },
