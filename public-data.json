@@ -1,7 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T22:24:43Z",
+  "updatedAt": "2026-12-29T17:13:58Z",
   "games": [
+    {
+      "id": "5f973250-4115-4d92-a24a-1a800019bb5c",
+      "title": "AJ-BLOOX",
+      "titleAr": "AJ-BLOOX",
+      "slug": "aj-bloox",
+      "platform": "ps4",
+      "platformLabel": "PS4",
+      "genre": "متعدد لاعبين",
+      "region": "USA",
+      "fileSize": "55mb",
+      "cusa": "CUSA90907",
+      "score": "",
+      "ratingCount": 0,
+      "favoriteCount": 0,
+      "coverImage": "/media/game/5f973250-4115-4d92-a24a-1a800019bb5c/cover?v=2026-12-29T11%3A52%3A53.412Z"
+    },
     {
       "id": "87090cb5-a31e-4425-8054-ee8b50a8f002",
       "title": "ROBLOX",
@@ -9,14 +25,14 @@
       "slug": "roblox",
       "platform": "ps4",
       "platformLabel": "PS4",
-      "genre": "عالم مفتوح | متعدد لاعبين",
+      "genre": "",
       "region": "USA",
       "fileSize": "1GB",
       "cusa": "CUSA12345",
       "score": "5.0",
       "ratingCount": 3,
       "favoriteCount": 5,
-      "coverImage": "/media/game/87090cb5-a31e-4425-8054-ee8b50a8f002/cover?v=2026-12-28T14%3A45%3A15.143Z"
+      "coverImage": "/media/game/87090cb5-a31e-4425-8054-ee8b50a8f002/cover?v=2026-12-29T15%3A46%3A44.511Z"
     },
     {
       "id": "79d69f6e-ec51-4e54-b077-c2e26a95a737",
