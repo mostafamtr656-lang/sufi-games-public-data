@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T06:15:42Z",
+  "updatedAt": "2026-12-31T14:37:30Z",
   "games": [
     {
       "id": "decd1fb5-9567-4dd2-8840-46964535d077",
@@ -3405,8 +3405,8 @@
       "region": "EUR",
       "fileSize": "32gb",
       "cusa": "",
-      "score": "",
-      "ratingCount": 0,
+      "score": "5.0",
+      "ratingCount": 1,
       "favoriteCount": 0,
       "coverImage": "/media/game/fbac998e-6276-4f61-a95e-87a167104b1d/cover?v=2026-12-11T16%3A18%3A44.216Z"
     },
